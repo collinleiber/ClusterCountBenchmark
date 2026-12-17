@@ -1,0 +1,14 @@
+numpy
+scikit-learn
+pandas
+kneed
+hdbscan
+matplotlib
+pyclustering
+kneeliverse
+torch
+torchvision
+tqdm
+easycython
+clustpy
+DPA @ git+https://github.com/dsmfreire/DPA
