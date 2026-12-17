@@ -71,9 +71,9 @@ n_data = 10
 n_kmeans_rep = 10
 
 posthocs = [
-        CVIMeasure("ControlARI", ari, True, use_gt=True),
-        CVIMeasure("SIL", silhouette_score, True, True),
-        CVIMeasure("DB", davies_bouldin_score, False, True)
+        PostHoc("ControlARI", ari, True, use_gt=True),
+        PostHoc("SIL", silhouette_score, True, True),
+        PostHoc("DB", davies_bouldin_score, False, True)
 ]
 acms = [
         ACM("OPTICS", OPTICS, True, {"min_samples": n_neighbors}),
