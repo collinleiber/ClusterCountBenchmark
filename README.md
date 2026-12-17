@@ -1,5 +1,5 @@
-# ClusterCountEstimationBenchmark
-Benchmark for methods that estimate the number of clusters in a dataset
+# Cluster Count Benchmark
+Benchmark for methods that estimate the number of clusters in a dataset.
 
 ## Installing instructions
 ```
